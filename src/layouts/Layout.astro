@@ -18,6 +18,7 @@ const {
     <meta name="description" content={description} />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="canonical" href="https://rebeca-torres.vercel.app/" />
 
     <link
       rel="preload"
@@ -32,17 +33,19 @@ const {
       content="Rebeca Torres | Ingeniería en Ciencias y Sistemas"
     />
     <meta property="og:description" content={description} />
+    <meta property="og:url" content="https://rebeca-torres.vercel.app/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Rebeca Torres — Portafolio" />
     <meta property="og:locale" content="es_GT" />
 
     <!-- Structured Data (JSON-LD) -->
-    <script type="application/ld+json">
+    <script is:inline type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Rebeca Ayline Torres Del Cid",
         "alternateName": "Rebeca Torres",
+        "url": "https://rebeca-torres.vercel.app",
         "sameAs": [
           "https://github.com/rebee03"
         ],
