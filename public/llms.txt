@@ -1,35 +1,17 @@
-# Portfolio
+# Rebeca Ayline Torres Del Cid — Portafolio
 
-> Open-source personal portfolio template for developers, built with Astro, React, and Tailwind CSS.
-> Designed to be cloned, customized, and deployed with minimal configuration; includes a working
-> contact form, a Spotify album embed, and a Firebase-backed like counter.
+> Portafolio profesional de Rebeca Torres, estudiante de 8vo semestre de Ingeniería en Ciencias y Sistemas en la USAC (Guatemala).
+> Especializada en desarrollo Full-Stack (React, TypeScript, Node.js, Python, Go), arquitecturas Cloud (AWS y Azure), seguridad e identidad (IAM, Cognito, Biometría Facial), compiladores e infraestructura de redes.
 
-Built as an Astro static site with React islands for interactive components. Requires Node.js >= 20
-and pnpm >= 9. External services needed for full functionality: a Formspree account (contact form)
-and a Firebase project (like counter). Spotify embed is a plain HTML iframe--no API key required.
+## Proyectos Destacados
+- Semi-Social (AWS Cloud & IA): https://github.com/MattSales/SEMINARIO1_B_2S2026_G12/tree/main/Proyecto
+- EduConnect (Plataforma de Tutorías): https://github.com/Kevin-alvarez1/AYD1_2S_G5
+- TaskFlow + CloudDrive (Multi-Cloud AWS & Azure): https://github.com/MattSales/SEMINARIO1_B_2S2026_G12/tree/main/Practica_2
+- Golampi Interpreter (Compiladores 2): https://github.com/rebee03/Golampi-Interpreter
+- Chapin Red (Infraestructura Cisco): https://github.com/rebee03
+- IPCmarket (Estructuras de Datos en Python): https://github.com/rebee03/Market
 
-## Docs
-
-- [README](https://github.com/Gothsec/Portfolio/blob/main/README.md): setup instructions, configuration guides for Spotify and Formspree, project structure, and deployment notes
-- [Spotify configuration guide](https://github.com/Gothsec/Portfolio/blob/main/README.md#show-your-favorite-spotify-album-or-your-own-): how to embed a Spotify album via iframe in `src/components/footer.astro`
-- [Formspree configuration guide](https://github.com/Gothsec/Portfolio/blob/main/README.md#set-up-contact-form-formspree-): how to wire the contact form in `src/components/contact.astro` to a Formspree endpoint
-- [Live demo](https://darkminimal.vercel.app): deployed instance of the portfolio
-- [Astro Themes listing](https://astro.build/themes/details/dark-minimal/): official theme entry
-
-## Stack
-
-- **Astro** -- static site generator and component orchestrator
-- **React 19** -- interactive islands (LetterGlitch animation, LikeButton, SkillsList)
-- **Tailwind CSS** -- utility-first styling
-- **TypeScript** -- type checking across `.astro` and `.tsx` files
-- **Firebase / Firestore** -- realtime like counter with optimistic UI updates
-- **Formspree** -- serverless contact form backend
-- **Montserrat** (Fontsource variable) -- primary typeface
-- **OGL** -- WebGL utility used by the LetterGlitch canvas effect
-- **pnpm** -- package manager (enforced via `only-allow`)
-
-## Optional
-
-- [MIT License](https://opensource.org/licenses/mit): copyright 2026 Oscar Hernandez; attribution required on redistribution
-- [GitHub repository](https://github.com/Gothsec/Portfolio): source code, issues, and pull requests
-- [ReactBits Showcase](https://www.reactbits.dev/showcase): LetterGlitch component origin
+## Contacto
+- GitHub: https://github.com/rebee03
+- Email: rebektorres03@gmail.com
+- CV: /cv y /cv/CV_Rebeca_Torres.pdf

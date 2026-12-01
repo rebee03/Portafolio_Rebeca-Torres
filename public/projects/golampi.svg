@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" role="img" aria-label="Golampi Interpreter Compiler Architecture">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#151220"/>
+      <stop offset="100%" stop-color="#0d0e13"/>
+    </linearGradient>
+    <radialGradient id="glow4" cx="80%" cy="80%" r="55%">
+      <stop offset="0%" stop-color="#a476ff" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#a476ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="380" fill="url(#bg4)"/>
+  <rect width="640" height="380" fill="url(#glow4)"/>
+
+  <!-- Terminal Window -->
+  <rect x="36" y="34" width="568" height="312" rx="16" fill="#13131b" stroke="#a476ff" stroke-opacity="0.35"/>
+  <rect x="36" y="34" width="568" height="38" rx="16" fill="#1b1a28"/>
+  <circle cx="60" cy="53" r="5" fill="#ff5f56"/>
+  <circle cx="78" cy="53" r="5" fill="#ffbd2e"/>
+  <circle cx="96" cy="53" r="5" fill="#27c93f"/>
+  <text x="122" y="57" fill="#c4b5fd" font-family="monospace" font-size="11">golampi-interpreter · ANTLR4 Pipeline</text>
+
+  <!-- Code snippet left -->
+  <text x="58" y="108" fill="#a476ff" font-family="monospace" font-size="13">func</text>
+  <text x="98" y="108" fill="#7dd3fc" font-family="monospace" font-size="13">evalScope</text>
+  <text x="172" y="108" fill="#e5e7eb" font-family="monospace" font-size="13">(ast Node) Result {</text>
+  <text x="74" y="134" fill="#9ca3af" font-family="monospace" font-size="12">// Lexer → Parser → Semantic Check</text>
+  <text x="74" y="160" fill="#e5e7eb" font-family="monospace" font-size="13">symTable.pushScope(ast.id)</text>
+  <text x="74" y="186" fill="#e5e7eb" font-family="monospace" font-size="13">checkStaticTypes(ast.expr)</text>
+  <text x="74" y="212" fill="#A9FF5B" font-family="monospace" font-size="13">return execute(ast)</text>
+  <text x="58" y="238" fill="#e5e7eb" font-family="monospace" font-size="13">}</text>
+
+  <!-- Pipeline steps bottom -->
+  <rect x="58" y="264" width="118" height="54" rx="10" fill="#1d1a2e" stroke="#a476ff" stroke-opacity="0.5"/>
+  <text x="117" y="287" text-anchor="middle" fill="#a476ff" font-family="monospace" font-size="10" font-weight="700">01 LEXER</text>
+  <text x="117" y="305" text-anchor="middle" fill="#e5e7eb" font-family="Montserrat, Arial, sans-serif" font-size="11">Tokens ANTLR4</text>
+
+  <rect x="192" y="264" width="118" height="54" rx="10" fill="#1d1a2e" stroke="#a476ff" stroke-opacity="0.5"/>
+  <text x="251" y="287" text-anchor="middle" fill="#a476ff" font-family="monospace" font-size="10" font-weight="700">02 PARSER</text>
+  <text x="251" y="305" text-anchor="middle" fill="#e5e7eb" font-family="Montserrat, Arial, sans-serif" font-size="11">Árbol AST</text>
+
+  <rect x="326" y="264" width="118" height="54" rx="10" fill="#1d1a2e" stroke="#a476ff" stroke-opacity="0.5"/>
+  <text x="385" y="287" text-anchor="middle" fill="#a476ff" font-family="monospace" font-size="10" font-weight="700">03 SEMÁNTICO</text>
+  <text x="385" y="305" text-anchor="middle" fill="#e5e7eb" font-family="Montserrat, Arial, sans-serif" font-size="11">Scopes &amp; Tipos</text>
+
+  <rect x="460" y="264" width="122" height="54" rx="10" fill="#16241d" stroke="#A9FF5B" stroke-opacity="0.5"/>
+  <text x="521" y="287" text-anchor="middle" fill="#A9FF5B" font-family="monospace" font-size="10" font-weight="700">04 REPORTES</text>
+  <text x="521" y="305" text-anchor="middle" fill="#e5e7eb" font-family="Montserrat, Arial, sans-serif" font-size="11">Errores &amp; Tabla</text>
+</svg>

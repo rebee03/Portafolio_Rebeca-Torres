@@ -1,23 +1,23 @@
 ---
 interface Props {
   title: string;
+  description?: string;
 }
 
-const { title } = Astro.props;
+const {
+  title,
+  description = "Rebeca Ayline Torres Del Cid — Estudiante de Ingeniería en Ciencias y Sistemas (USAC). Desarrollo de software, arquitecturas Cloud en AWS/Azure, compiladores y redes.",
+} = Astro.props;
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <title>{title} | Portfolio</title>
-    <meta
-      name="description"
-      content="Your Name - Software Developer building interactive and seamless digital experiences with cutting-edge frontend development."
-    />
+    <title>{title} | Portafolio</title>
+    <meta name="description" content={description} />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/png" href="/favicon.png" />
-    <link rel="canonical" href="https://darkminimal.vercel.app/" />
 
     <link
       rel="preload"
@@ -29,42 +29,29 @@ const { title } = Astro.props;
 
     <meta
       property="og:title"
-      content="Your Name | Software Developer"
+      content="Rebeca Torres | Ingeniería en Ciencias y Sistemas"
     />
-    <meta
-      property="og:description"
-      content="Portfolio of Your Name, Software Developer specializing in frontend and interactive experiences."
-    />
-    <meta
-      property="og:image"
-      content="https://darkminimal.vercel.app/og.image.png"
-    />
-    <meta property="og:url" content="https://darkminimal.vercel.app" />
+    <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:site_name"
-      content="Your Name Portfolio"
-    />
+    <meta property="og:site_name" content="Rebeca Torres — Portafolio" />
+    <meta property="og:locale" content="es_GT" />
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "Person",
-        "name": "Your Name",
-        "alternateName": "Your Name",
-        "url": "https://darkminimal.vercel.app",
-        "image": "https://darkminimal.vercel.app/og.image.png",
+        "name": "Rebeca Ayline Torres Del Cid",
+        "alternateName": "Rebeca Torres",
         "sameAs": [
-          "https://github.com",
-          "https://linkedin.com"
+          "https://github.com/rebee03"
         ],
-        "jobTitle": "Software Developer",
-        "description": "Software Developer building interactive and seamless digital experiences."
+        "jobTitle": "Estudiante de Ingeniería en Ciencias y Sistemas & Software Developer",
+        "description": "Desarrollo de software Full-Stack, arquitecturas Cloud (AWS y Azure), seguridad e identidad (Cognito/IAM), compiladores e infraestructura de redes."
       }
     </script>
   </head>
-  <body class="bg-[--background] sm:px-28 lg:px-20 px-9">
+  <body class="bg-[--background] sm:px-28 lg:px-20 px-6 md:px-9 antialiased">
     <slot />
   </body>
 </html>
@@ -81,10 +68,18 @@ const { title } = Astro.props;
 
   :root {
     --background: #101010;
+    --component-bg: #161616d9;
+    --container: #141414;
+    --line: #ffffff18;
     --sec: #a476ff;
+    --pink: #c084fc;
     --white: #dfdfdf;
     --white-icon: #f3f3f398;
-    --white-icon-tr: #f3f3f310;
+    --white-icon-tr: #f3f3f312;
+  }
+
+  html {
+    scroll-behavior: smooth;
   }
 
   * {
@@ -104,28 +99,26 @@ const { title } = Astro.props;
   }
 
   /* Scrollbar styles */
-
   ::-webkit-scrollbar {
-    width: 15px;
+    width: 10px;
   }
 
   ::-webkit-scrollbar-track {
-    background: var(--container);
-    border-radius: 30px;
+    background: var(--background);
   }
 
   ::-webkit-scrollbar-thumb {
-    background: var(--background);
+    background: #2a2a2a;
     border-radius: 10px;
   }
 
   ::-webkit-scrollbar-thumb:hover {
-    background: var(--pink);
+    background: var(--sec);
   }
 
   /* Scrollbar styles for Firefox */
   * {
     scrollbar-width: thin;
-    scrollbar-color: var(--line) var(--container);
+    scrollbar-color: #2a2a2a var(--background);
   }
 </style>

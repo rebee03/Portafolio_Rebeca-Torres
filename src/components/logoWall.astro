@@ -1,44 +1,52 @@
 ---
 const technologies = [
-  "astro",
-  "vue",
-  "react",
-  "typeScript",
-  "tailwindcss",
-  "next",
-  "nodejs",
-  "HTML5",
-  "CSS3",
-  "javaScript",
-  "git",
-  "supabase",
-  "mysql",
-  "bash",
+  { file: "react", label: "React" },
+  { file: "typeScript", label: "TypeScript" },
+  { file: "nodejs", label: "Node.js" },
+  { file: "python", label: "Python" },
+  { file: "go", label: "Go" },
+  { file: "java", label: "Java" },
+  { file: "aws", label: "AWS" },
+  { file: "azure", label: "Azure" },
+  { file: "docker", label: "Docker" },
+  { file: "postgresql", label: "PostgreSQL" },
+  { file: "mysql", label: "MySQL" },
+  { file: "tailwindcss", label: "Tailwind CSS" },
+  { file: "linux", label: "Linux" },
+  { file: "git", label: "Git" },
+  { file: "javaScript", label: "JavaScript" },
+  { file: "bash", label: "Bash" },
 ];
 ---
 
 <div class="relative overflow-x-hidden py-8">
-  <div class="pointer-events-none absolute inset-y-0 left-0 w-32 bg-gradient-to-r from-[var(--background)] to-transparent z-20"></div>
-  <div class="pointer-events-none absolute inset-y-0 right-0 w-32 bg-gradient-to-l from-[var(--background)] to-transparent z-20"></div>
+  <div
+    class="pointer-events-none absolute inset-y-0 left-0 w-24 md:w-32 bg-gradient-to-r from-[var(--background)] to-transparent z-20"
+  >
+  </div>
+  <div
+    class="pointer-events-none absolute inset-y-0 right-0 w-24 md:w-32 bg-gradient-to-l from-[var(--background)] to-transparent z-20"
+  >
+  </div>
 
   <div class="flex animate-scroll w-max will-change-transform">
     {
       [...technologies, ...technologies].map((tech, index) => (
-        <div 
-          class="flex items-center gap-2 pr-12 md:pr-20 group transition-all duration-300"
+        <div
+          class="flex items-center gap-2.5 pr-12 md:pr-20 group transition-all duration-300"
           aria-hidden={index >= technologies.length ? "true" : "false"}
         >
           <img
-            src={`/svg/${tech}.svg`}
-            alt={tech}
-            class="h-7 w-auto object-contain transition-transform group-hover:scale-110 opacity-60"
-            width="30"
-            height="30"
+            src={`/svg/${tech.file}.svg`}
+            alt={tech.label}
+            class="h-7 w-7 object-contain transition-transform group-hover:scale-110 opacity-75 group-hover:opacity-100"
+            width="28"
+            height="28"
             loading={index < technologies.length ? "eager" : "lazy"}
             decoding="async"
           />
-          <span class="text-lg font-medium text-[var(--white-icon)] whitespace-nowrap">
-            {tech.charAt(0).toUpperCase() + tech.slice(1)}
+          <span class="text-base md:text-lg font-medium text-[var(--white-icon)] group-hover:text-[var(--white)] transition-colors whitespace-nowrap">
+            {tech.label}
           </span>
         </div>
       ))
@@ -56,12 +64,12 @@ const technologies = [
     }
   }
   .animate-scroll {
-    animation: scroll 60s linear infinite;
+    animation: scroll 55s linear infinite;
   }
 
   @media (min-width: 768px) {
     .animate-scroll {
-      animation-duration: 50s;
+      animation-duration: 45s;
     }
   }
 </style>
