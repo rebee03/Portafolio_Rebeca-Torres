@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" role="img" aria-label="Semi-Social AWS Cloud Architecture">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14111d"/>
+      <stop offset="100%" stop-color="#0d0d12"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="75%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#a476ff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#a476ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid1" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0v32" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="380" fill="url(#bg1)"/>
+  <rect width="640" height="380" fill="url(#grid1)"/>
+  <rect width="640" height="380" fill="url(#glow1)"/>
+
+  <!-- Header pill -->
+  <rect x="34" y="28" width="168" height="28" rx="14" fill="#a476ff" fill-opacity="0.16" stroke="#a476ff" stroke-opacity="0.4"/>
+  <circle cx="52" cy="42" r="4" fill="#A9FF5B"/>
+  <text x="64" y="46" fill="#e5d7ff" font-family="Montserrat, Arial, sans-serif" font-size="11" font-weight="600">AWS CLOUD · AI &amp; IAM</text>
+
+  <!-- Architecture Nodes -->
+  <g stroke="#a476ff" stroke-opacity="0.45" stroke-width="1.6" fill="none">
+    <path d="M168 158 L244 158"/>
+    <path d="M396 158 L468 118"/>
+    <path d="M396 158 L468 198"/>
+    <path d="M320 198 L320 250"/>
+  </g>
+
+  <!-- Left Node: Cognito + Biometrics -->
+  <rect x="36" y="106" width="132" height="104" rx="14" fill="#181624" stroke="#a476ff" stroke-opacity="0.55"/>
+  <text x="52" y="132" fill="#a476ff" font-family="monospace" font-size="10" font-weight="700">AUTH &amp; SECURITY</text>
+  <text x="52" y="156" fill="#f3f3f3" font-family="Montserrat, Arial, sans-serif" font-size="14" font-weight="700">Cognito + IAM</text>
+  <text x="52" y="176" fill="#a8a8b3" font-family="Montserrat, Arial, sans-serif" font-size="11">Rekognition Face</text>
+  <text x="52" y="193" fill="#A9FF5B" font-family="monospace" font-size="10">JWT · OTP Verified</text>
+
+  <!-- Center Node: ALB + EC2 Cluster -->
+  <rect x="244" y="114" width="152" height="84" rx="14" fill="#1d1830" stroke="#a476ff" stroke-width="1.5"/>
+  <text x="260" y="138" fill="#d4bcff" font-family="monospace" font-size="10" font-weight="700">COMPUTE CLUSTER</text>
+  <text x="260" y="162" fill="#ffffff" font-family="Montserrat, Arial, sans-serif" font-size="15" font-weight="700">ALB → 2× EC2</text>
+  <text x="260" y="182" fill="#a8a8b3" font-family="Montserrat, Arial, sans-serif" font-size="11">Node · Python · WS</text>
+
+  <!-- Right Top: Serverless -->
+  <rect x="468" y="76" width="138" height="82" rx="14" fill="#181624" stroke="#ffffff" stroke-opacity="0.16"/>
+  <text x="484" y="100" fill="#ffad5a" font-family="monospace" font-size="10" font-weight="700">SERVERLESS</text>
+  <text x="484" y="122" fill="#f3f3f3" font-family="Montserrat, Arial, sans-serif" font-size="14" font-weight="700">Lambda + S3</text>
+  <text x="484" y="142" fill="#a8a8b3" font-family="Montserrat, Arial, sans-serif" font-size="11">API Gateway</text>
+
+  <!-- Right Bottom: AI Services -->
+  <rect x="468" y="174" width="138" height="82" rx="14" fill="#181624" stroke="#ffffff" stroke-opacity="0.16"/>
+  <text x="484" y="198" fill="#74e2d0" font-family="monospace" font-size="10" font-weight="700">AI SERVICES</text>
+  <text x="484" y="220" fill="#f3f3f3" font-family="Montserrat, Arial, sans-serif" font-size="14" font-weight="700">Lex &amp; Translate</text>
+  <text x="484" y="240" fill="#a8a8b3" font-family="Montserrat, Arial, sans-serif" font-size="11">Auto-Tags + Bot</text>
+
+  <!-- Bottom Center: RDS -->
+  <rect x="234" y="250" width="172" height="62" rx="14" fill="#16161d" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="320" y="276" text-anchor="middle" fill="#f3f3f3" font-family="Montserrat, Arial, sans-serif" font-size="13" font-weight="700">Amazon RDS (PostgreSQL)</text>
+  <text x="320" y="295" text-anchor="middle" fill="#a8a8b3" font-family="monospace" font-size="10">High Availability · VPC</text>
+
+  <!-- Footer tag -->
+  <text x="36" y="346" fill="#ffffff" fill-opacity="0.35" font-family="monospace" font-size="11">SEMINARIO DE SISTEMAS 1 · GRUPO 12 · SEMI-SOCIAL</text>
+</svg>

@@ -1,92 +1,150 @@
-<section id="contact" class="w-full py-12 border-t border-[#ffffff10]">
+<section id="contact" class="w-full py-14 border-t border-[#ffffff10]">
   <div class="max-w-5xl mx-auto">
-    <h2 class="text-lg text-[var(--sec)] mb-2 shiny-sec">Let's talk</h2>
-    <h3 class="text-4xl md:text-5xl font-medium text-[var(--white)] mb-6">
-      Contact
+    <h2 class="text-lg text-[var(--sec)] mb-2 shiny-sec">Hablemos</h2>
+    <h3 class="text-4xl md:text-5xl font-medium text-[var(--white)] mb-8">
+      Contacto
     </h3>
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-      <div class="text-[var(--white-icon)]">
-        <p class="mb-4">
-          Have a question or a project in mind? Feel free to reach out.
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+      <div class="text-[var(--white-icon)] space-y-6">
+        <p class="text-base leading-relaxed">
+          ¿Buscas una desarrolladora responsable, con bases sólidas en
+          ingeniería y rápida capacidad de aprendizaje para tu equipo o proyecto?
+          Será un gusto conversar contigo.
         </p>
-        <div class="flex items-center gap-2">
-          <span>Location:</span>
-          <span class="text-[var(--white)]">Your country</span>
+
+        <div class="space-y-3 text-sm md:text-base">
+          <div class="flex items-center gap-3">
+            <span class="text-[var(--sec)] font-medium w-24">Ubicación:</span>
+            <span class="text-[var(--white)]">Ciudad de Guatemala, GT</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="text-[var(--sec)] font-medium w-24">Correo:</span>
+            <a
+              href="mailto:rebektorres03@gmail.com"
+              class="text-[var(--white)] hover:text-[var(--sec)] transition-colors break-all"
+            >
+              rebektorres03@gmail.com
+            </a>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="text-[var(--sec)] font-medium w-24">GitHub:</span>
+            <a
+              href="https://github.com/rebee03"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-[var(--white)] hover:text-[var(--sec)] transition-colors"
+            >
+              github.com/rebee03
+            </a>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-3 pt-2">
+          <button
+            id="copy-email-btn"
+            type="button"
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-[#a476ff45] bg-[#a476ff14] text-[#e5d7ff] hover:bg-[#a476ff28] transition text-sm font-medium"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="size-4"
+            >
+              <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+              <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+            </svg>
+            <span id="copy-email-label">Copiar correo</span>
+          </button>
+
+          <a
+            href="/cv"
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-[var(--white-icon-tr)] bg-[#1414149c] text-[var(--white)] hover:bg-[var(--white-icon-tr)] transition text-sm font-medium"
+          >
+            Ver CV actualizado ↗
+          </a>
         </div>
       </div>
 
       <div>
-        <form
-          id="contact-form"
-          action="https://formspree.io/f/YOUR_FORM_ID_HERE"
-          method="POST"
-          class="flex flex-col gap-4"
-        >
+        <form id="contact-form" class="flex flex-col gap-4">
           <input
             type="text"
             name="from_name"
-            placeholder="Name"
+            placeholder="Tu nombre o empresa"
             required
-            class="px-4 py-2 bg-[#1414149c] text-[var(--white)] border border-[var(--white-icon-tr)] rounded-lg focus:outline-none focus:ring-2 focus:ring-[var(--sec)]"
+            class="px-4 py-3 bg-[#1414149c] text-[var(--white)] placeholder:text-[var(--white-icon)]/60 border border-[var(--white-icon-tr)] rounded-xl focus:outline-none focus:ring-2 focus:ring-[var(--sec)]"
           />
           <input
-            type="email"
-            name="reply_to"
-            placeholder="Email"
+            type="text"
+            name="subject"
+            placeholder="Asunto (ej. Oportunidad laboral, Proyecto)"
             required
-            class="px-4 py-2 bg-[#1414149c] text-[var(--white)] border border-[var(--white-icon-tr)] rounded-lg focus:outline-none focus:ring-2 focus:ring-[var(--sec)]"
+            class="px-4 py-3 bg-[#1414149c] text-[var(--white)] placeholder:text-[var(--white-icon)]/60 border border-[var(--white-icon-tr)] rounded-xl focus:outline-none focus:ring-2 focus:ring-[var(--sec)]"
           />
           <textarea
             name="message"
-            placeholder="Message"
-            rows="6"
+            placeholder="Escribe tu mensaje..."
+            rows="5"
             required
-            class="px-4 py-2 bg-[#1414149c] text-[var(--white)] border border-[var(--white-icon-tr)] rounded-lg focus:outline-none focus:ring-2 focus:ring-[var(--sec)] resize-none"
+            class="px-4 py-3 bg-[#1414149c] text-[var(--white)] placeholder:text-[var(--white-icon)]/60 border border-[var(--white-icon-tr)] rounded-xl focus:outline-none focus:ring-2 focus:ring-[var(--sec)] resize-none"
           ></textarea>
           <button
             type="submit"
-            class="px-4 py-2 bg-[var(--white-icon-tr)] text-[var(--white)] rounded-lg opacity-60 transition-opacity border border-[var(--white-icon-tr)] hover:opacity-100 hover:bg-[var(--white-icon-tr)]"
+            class="px-5 py-3 bg-[var(--sec)] text-[#101010] font-semibold rounded-xl transition hover:bg-[#b892ff] shadow-[0_0_20px_rgba(164,118,255,0.25)]"
           >
-            Submit
+            Enviar mensaje por correo
           </button>
         </form>
-        <div
+        <p
           id="form-message"
-          class="hidden justify-center items-center mt-4 text-[var(--white)] text-lg"
+          class="hidden mt-4 text-sm text-[#A9FF5B]"
         >
-          ✅ Thank you for your message!
-        </div>
+          ✓ Abriendo tu cliente de correo con el mensaje preparado.
+        </p>
       </div>
     </div>
   </div>
 </section>
 
-<script type="module" is:inline>
+<script is:inline>
+  const copyBtn = document.getElementById("copy-email-btn");
+  const copyLabel = document.getElementById("copy-email-label");
+
+  if (copyBtn && copyLabel) {
+    copyBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText("rebektorres03@gmail.com");
+        copyLabel.textContent = "¡Correo copiado!";
+        setTimeout(() => {
+          copyLabel.textContent = "Copiar correo";
+        }, 2000);
+      } catch {
+        window.location.href = "mailto:rebektorres03@gmail.com";
+      }
+    });
+  }
+
   const form = document.getElementById("contact-form");
   const formMessage = document.getElementById("form-message");
 
-  form.addEventListener("submit", async (e) => {
-    e.preventDefault();
-    const formData = new FormData(form);
+  if (form) {
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const data = new FormData(form);
+      const name = (data.get("from_name") || "").toString().trim();
+      const subject = (data.get("subject") || "Contacto desde Portafolio").toString().trim();
+      const message = (data.get("message") || "").toString().trim();
 
-    try {
-      const response = await fetch(form.action, {
-        method: "POST",
-        body: formData,
-        headers: { Accept: "application/json" },
-      });
-      if (response.ok) {
-        form.reset();
-        form.style.display = "none";
-        formMessage.classList.remove("hidden");
-      } else {
-        const data = await response.json();
-        console.error("Error response:", data);
-        alert("There was a problem sending your message.");
-      }
-    } catch (error) {
-      console.error("Error:", error);
-      alert("There was a problem sending your message.");
-    }
-  });
+      const body = `Hola Rebeca,\n\nSoy ${name}.\n\n${message}`;
+      const mailto = `mailto:rebektorres03@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = mailto;
+      if (formMessage) formMessage.classList.remove("hidden");
+    });
+  }
 </script>

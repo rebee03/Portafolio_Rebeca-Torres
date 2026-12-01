@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" role="img" aria-label="IPCmarket Dynamic Memory Data Structures">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#19141b"/>
+      <stop offset="100%" stop-color="#0f1016"/>
+    </linearGradient>
+    <radialGradient id="glow6" cx="72%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="380" fill="url(#bg6)"/>
+  <rect width="640" height="380" fill="url(#glow6)"/>
+
+  <rect x="34" y="28" width="218" height="28" rx="14" fill="#f59e0b" fill-opacity="0.14" stroke="#f59e0b" stroke-opacity="0.4"/>
+  <text x="50" y="46" fill="#fde68a" font-family="monospace" font-size="11" font-weight="700">PYTHON · DYNAMIC MEMORY</text>
+
+  <!-- Linked List Nodes -->
+  <g stroke="#a476ff" stroke-width="2" fill="none">
+    <path d="M168 140 L214 140"/>
+    <path d="M214 140 L206 134 M214 140 L206 146"/>
+    <path d="M352 140 L398 140"/>
+    <path d="M398 140 L390 134 M398 140 L390 146"/>
+    <path d="M536 140 L570 140 L570 218 L70 218 L70 140 L84 140" stroke-dasharray="5 5" stroke-opacity="0.45"/>
+  </g>
+
+  <rect x="46" y="102" width="122" height="76" rx="12" fill="#181622" stroke="#f59e0b" stroke-opacity="0.5"/>
+  <text x="107" y="128" text-anchor="middle" fill="#fde68a" font-family="monospace" font-size="10" font-weight="700">NODE 0x01</text>
+  <text x="107" y="150" text-anchor="middle" fill="#ffffff" font-family="Montserrat, Arial, sans-serif" font-size="13" font-weight="700">Lista Doble</text>
+  <text x="107" y="167" text-anchor="middle" fill="#9ca3af" font-family="monospace" font-size="9">prev ←→ next</text>
+
+  <rect x="220" y="102" width="132" height="76" rx="12" fill="#181622" stroke="#a476ff" stroke-opacity="0.55"/>
+  <text x="286" y="128" text-anchor="middle" fill="#d4bcff" font-family="monospace" font-size="10" font-weight="700">NODE 0x02</text>
+  <text x="286" y="150" text-anchor="middle" fill="#ffffff" font-family="Montserrat, Arial, sans-serif" font-size="13" font-weight="700">Pila Carrito</text>
+  <text x="286" y="167" text-anchor="middle" fill="#9ca3af" font-family="monospace" font-size="9">LIFO · push/pop</text>
+
+  <rect x="404" y="102" width="132" height="76" rx="12" fill="#181622" stroke="#34d399" stroke-opacity="0.5"/>
+  <text x="470" y="128" text-anchor="middle" fill="#6ee7b7" font-family="monospace" font-size="10" font-weight="700">NODE 0x03</text>
+  <text x="470" y="150" text-anchor="middle" fill="#ffffff" font-family="Montserrat, Arial, sans-serif" font-size="13" font-weight="700">Ortogonal</text>
+  <text x="470" y="167" text-anchor="middle" fill="#9ca3af" font-family="monospace" font-size="9">Matriz 2D XML</text>
+
+  <!-- Summary Card -->
+  <rect x="46" y="242" width="548" height="72" rx="12" fill="#14141d" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="68" y="272" fill="#ffffff" font-family="Montserrat, Arial, sans-serif" font-size="14" font-weight="700">IPCmarket — AppCommerce sin Base de Datos</text>
+  <text x="68" y="294" fill="#9ca3af" font-family="monospace" font-size="11">4 TDAs desde cero · Ingesta masiva XML · Reportes Graphviz</text>
+
+  <text x="46" y="348" fill="#ffffff" fill-opacity="0.38" font-family="monospace" font-size="11">PROGRAMACIÓN ORIENTADA A OBJETOS · PYTHON</text>
+</svg>
