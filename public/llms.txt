@@ -4,9 +4,9 @@
 > Especializada en desarrollo Full-Stack (React, TypeScript, Node.js, Python, Go), arquitecturas Cloud (AWS y Azure), seguridad e identidad (IAM, Cognito, Biometría Facial), compiladores e infraestructura de redes.
 
 ## Proyectos Destacados
-- Semi-Social (AWS Cloud & IA): https://github.com/MattSales/SEMINARIO1_B_2S2026_G12/tree/main/Proyecto
+- Semi-Social (AWS Cloud & IA): https://github.com/rebee03/Semi-Social/tree/main/Proyecto
 - EduConnect (Plataforma de Tutorías): https://github.com/rebee03/EduConnect_Tutorias
-- TaskFlow + CloudDrive (Multi-Cloud AWS & Azure): https://github.com/MattSales/SEMINARIO1_B_2S2026_G12/tree/main/Practica_2
+- TaskFlow + CloudDrive (Multi-Cloud AWS & Azure): https://github.com/rebee03/Semi-Social/tree/main/Practica_2
 - Golampi Interpreter (Compiladores 2): https://github.com/rebee03/Golampi-Interpreter
 - SAGE — Datatón INE 2026 (IA, Go, React, Ollama, Whisper): https://github.com/MiguelGalicia13/Archileros_DatatonINE
 - IPCmarket (Estructuras de Datos en Python): https://github.com/rebee03/Market

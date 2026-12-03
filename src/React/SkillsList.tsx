@@ -64,12 +64,12 @@ const SkillsList = () => {
     "Desarrollo Full-Stack": [
       "Interfaces modernas con React, TypeScript, Redux Toolkit y Tailwind CSS",
       "Diseño e integración de APIs REST con Node.js, Python (Flask) y Go",
-      "Bases de datos relacionales (PostgreSQL / MySQL) y pruebas E2E con Cypress",
+      "Bases de datos relacionales (PostgreSQL / MySQL)",
     ],
     "Cloud, Seguridad & DevOps": [
       "Identidad y seguridad en AWS: IAM, Amazon Cognito, JWT y Biometría (Rekognition)",
       "Arquitecturas multi-cloud en AWS y Azure (EC2/VMs, S3/Blob, RDS, Load Balancers, Lambda/Functions)",
-      "Contenerización con Docker, Docker Compose y pipelines CI/CD en GitHub Actions",
+      "Contenerización con Docker, Docker Compose",
     ],
     "Sistemas, Redes & Compiladores": [
       "Administración de entornos Linux, Bash y mantenimiento de hardware/software",
